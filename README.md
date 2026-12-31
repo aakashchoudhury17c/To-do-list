@@ -6,7 +6,7 @@ A simple command-line To-Do List application built using C++.
 
 - Add new tasks
 - View all tasks
-- Mark tasks as completed
+-  It marks tasks as completed
 - Display pending and completed status
 - Interactive menu
 
